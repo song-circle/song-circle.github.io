@@ -11,6 +11,20 @@
    ========================================================================== */
 window.PROJECTS = [
   {
+    slug: "odoo-mfg-erp",
+    image: "/assets/projects/odoo-mfg-erp.webp",
+    title: { ko: "제조업 ERP 커스터마이징 (Odoo 19)", en: "Manufacturing ERP customization (Odoo 19)" },
+    summary: {
+      ko: "가상의 전자부품 제조사를 놓고 Odoo 19를 커스터마이징한 작업 공간. 수주→출하→청구 흐름을 SQL로 먼저 풀고 모듈로 옮겼습니다. 납기 지연·여신 한도 차단·채권 연령, BOM 모든 단계의 날짜별 자재 소요 계획(발주 기한·늦음, 견적 요청·제조 오더 만들기), 옛 ERP 데이터 이관과 키별 정합성 검증.",
+      en: "Odoo 19 customization for a fictional electronic parts maker: delivery delays, credit limit blocking, receivable aging, a time-phased multi-level material plan with order-by dates, and legacy data migration with key-by-key verification."
+    },
+    status: "dev",
+    tags: ["Python", "Odoo", "PostgreSQL", "SQL"],
+    github: "https://github.com/song-circle/odoo-mfg-erp",
+    video: "",
+    detail: false
+  },
+  {
     slug: "cpu-benchmark",
     image: "/assets/projects/cpu-benchmark.webp",
     title: { ko: "cpu-bench · 진단형 CPU 벤치마크", en: "cpu-bench · Diagnostic CPU benchmark" },
@@ -18,7 +32,7 @@ window.PROJECTS = [
       ko: "점수만 보여 주지 않고, 내 PC가 제 성능을 내는지와 그 이유, 나아지는 방법까지 알려 주는 Windows용 무료 CPU 벤치마크. 개발 과정을 유튜브 '버그로그'에 연재합니다.",
       en: "A free Windows CPU benchmark that tells you not just a score, but whether your PC performs as it should, why, and how to improve it. Built on camera for the YouTube channel BugLog."
     },
-    status: "dev",
+    status: "released",
     tags: ["C/C++", "Windows", "DLL", "Named Pipe"],
     github: "https://github.com/song-circle/devlog-kr/tree/main/cpu-bench",
     download: "https://github.com/song-circle/devlog-kr/releases?q=cpu-bench",
@@ -29,7 +43,8 @@ window.PROJECTS = [
         heading: "무엇을 알려 주나",
         items: [
           "제 성능 발휘율(%)과 한눈에 보는 상태: 발열·성능 유지, 메모리 이론 속도 대비, 쉴 때 CPU 사용, 전원 설정, 그래픽카드·SSD·랜 연결",
-          "측정 결과는 이 PC에만 저장하고 외부로 보내지 않음"
+          "같은 CPU를 쓰는 다른 PC 기록과 비교(앱 안의 기준표, 인터넷 접속 없음)",
+          "측정 결과는 이 PC에만 저장. [결과 보내기]는 보낼 내용을 먼저 보여 주고, 직접 GitHub에 제출할 때만 보내짐"
         ]
       },
       {
@@ -47,21 +62,21 @@ window.PROJECTS = [
           "PC가 안정적인지: 반복 중 결과가 한 번이라도 달라지면 불안정한 오버클럭·메모리 설정(XMP)을 경고"
         ]
       },
-      { heading: "다운로드", body: "최신 버전 0.6.0 (2026-11-23, 부동소수점 측정 추가). GitHub Releases에서 cpu-bench-<버전>-win-x64.zip을 받아 압축을 풀고 cpu-bench.exe를 실행합니다. 설치가 필요 없고 Windows 10/11 x64에서 동작합니다. 아직 코드 서명 전 초기 버전이라 첫 실행 때 Windows 경고가 뜰 수 있습니다." }
+      { heading: "다운로드", body: "최신 버전 0.9.0 (2026-11-30, 같은 CPU 비교·결과 보내기). 지금은 버그 수정만 합니다. GitHub Releases에서 cpu-bench-<버전>-win-x64.zip을 받아 압축을 풀고 cpu-bench.exe를 실행합니다. 설치가 필요 없고 Windows 10/11 x64에서 동작합니다. 아직 코드 서명 전 초기 버전이라 첫 실행 때 Windows 경고가 뜰 수 있습니다." }
     ]
   },
   {
     slug: "ai-office",
     image: "/assets/projects/ai-office.webp",
-    title: { ko: "AI Office (가칭)", en: "AI Office (working title)" },
+    title: { ko: "코드반장", en: "Codebanjang (AI team coding)" },
     summary: {
-      ko: "요청 하나를 AI 팀(PM·개발·QA)이 나눠 실제 코드를 고치고, 테스트로 검증한 뒤 내가 승인해야만 반영되는 Windows 도구. 테스트 파일을 AI가 바꾸면 되돌리고 실패 처리합니다.",
-      en: "Hand one request to an AI team (PM, dev, QA) that splits the work, edits real code, verifies with tests, and only lands changes after my approval."
+      ko: "요청 하나를 AI 팀(PM·개발·QA)이 나눠 실제 코드를 고치고, 테스트로 검증한 뒤 내가 승인해야만 반영되는 Windows 앱. 테스트 파일을 AI가 바꾸면 되돌리고 실패 처리하고, 비밀 파일은 읽지 못하게 막습니다. 비개발자용 쉬운 화면(물어보기·고쳐 줘)도 있습니다.",
+      en: "A Windows app where an AI team (PM, dev, QA) splits a request, edits real code and verifies it with tests; nothing lands without my approval. Includes a simple mode for non-developers."
     },
     status: "dev",
-    tags: ["Go", "LLM", "AI Agent"],
-    github: "https://github.com/song-circle/devlog-kr/tree/main/ai-office",
-    video: "",
+    tags: ["Go", "Wails", "LLM", "AI Agent"],
+    github: "https://github.com/song-circle/devlog-kr/tree/main/codebanjang",
+    video: "https://www.youtube.com/watch?v=NXg8xDydDNw",
     detail: false
   },
   {
@@ -69,12 +84,26 @@ window.PROJECTS = [
     image: "/assets/projects/tax-app.webp",
     title: { ko: "내 세금 한눈에", en: "My taxes at a glance" },
     summary: {
-      ko: "홈택스·위택스에 흩어진 환급금·납부할 세금·체납액을 한 화면에 모으고, AI가 놓친 환급·경정청구 대상·납부 우선순위·기한을 분석해 주는 본인용 웹앱.",
-      en: "A personal web app that gathers refunds, taxes due and arrears from Korea's national and local tax portals, with AI analysis of missed refunds and deadlines."
+      ko: "직장인이 놓친 세금 공제를 찾고 낼 돈·돌려받을 돈을 한곳에서 보는 웹·폰 앱. 연말정산 미리보기, 월세·의료비 등 공제 계산, 지난 5년 경정청구 예상. 서버 없이 자료는 내 기기에만 남고, 계산 근거(법 조항)를 같이 보여 줍니다.",
+      en: "A web and Android app that finds missed tax deductions and shows what you owe or get back. Year-end tax preview, deduction calculators, 5-year refund claims. No server: your data stays on your device, with the legal basis shown for every number."
     },
     status: "dev",
-    tags: ["TypeScript", "Claude API"],
+    tags: ["TypeScript", "Capacitor", "Android"],
     github: "https://github.com/song-circle/tax_app",
+    download: "https://song-circle.github.io/tax_app/",
+    video: "",
+    detail: false
+  },
+  {
+    slug: "jjin-review",
+    title: { ko: "찐후기 필터", en: "Sponsored review badge (Chrome)" },
+    summary: {
+      ko: "블로그 검색 결과에 협찬 표기가 있는 글인지 배지로 보여 주는 크롬 확장. 본문의 협찬 문구와 배너 이미지 속 글자까지 확인하고 근거를 보여 줍니다. 데이터는 수집하지 않습니다. 네이버 검색 결과 지원.",
+      en: "A Chrome extension that badges blog search results that disclose sponsorship, checking the post text and even text inside banner images. Collects no data."
+    },
+    status: "dev",
+    tags: ["JavaScript", "Chrome Extension", "OCR"],
+    github: "https://github.com/song-circle/devlog-kr/tree/main/jjin-review",
     video: "",
     detail: false
   },
