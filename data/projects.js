@@ -15,8 +15,8 @@ window.PROJECTS = [
     image: "/assets/projects/odoo-mfg-erp.webp",
     title: { ko: "제조업 ERP 커스터마이징 (Odoo 19)", en: "Manufacturing ERP customization (Odoo 19)" },
     summary: {
-      ko: "가상의 전자부품 제조사를 놓고 Odoo 19를 커스터마이징한 작업 공간. 수주→출하→청구 흐름을 SQL로 먼저 풀고 모듈로 옮겼습니다. 납기 지연·여신 한도 차단·채권 연령, BOM 모든 단계의 날짜별 자재 소요 계획(발주 기한·늦음, 견적 요청·제조 오더 만들기), 옛 ERP 데이터 이관과 키별 정합성 검증.",
-      en: "Odoo 19 customization for a fictional electronic parts maker: delivery delays, credit limit blocking, receivable aging, a time-phased multi-level material plan with order-by dates, and legacy data migration with key-by-key verification."
+      ko: "가상의 전자부품 제조사를 놓고 Odoo 19를 커스터마이징한 작업 공간. 수주→출하→청구 흐름을 SQL로 먼저 풀고 모듈로 옮겼습니다. 납기 지연·여신 한도 차단·채권 연령, BOM 모든 단계의 날짜별 자재 소요 계획(발주 기한·늦음, 견적 요청·제조 오더 만들기, 기존 발주 앞당김·미룸·취소 제안), 옛 ERP 데이터 이관과 키별 정합성 검증.",
+      en: "Odoo 19 customization for a fictional electronic parts maker: delivery delays, credit limit blocking, receivable aging, a time-phased multi-level material plan with order-by dates and reschedule messages, and legacy data migration with key-by-key verification."
     },
     status: "dev",
     tags: ["Python", "Odoo", "PostgreSQL", "SQL"],
