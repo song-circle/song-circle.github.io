@@ -31,7 +31,6 @@ window.CAREER = [
     current: true,
     points: [
       "커뮤니티, 쇼핑몰, 보건교사 기록 시스템의 유지보수와 기능 추가 개발을 혼자 맡음",
-      "기존 서비스 고도화와 기능 개선, 유지보수 담당",
       "PHP·Java·TypeScript·Python으로 된 서비스를 Naver Cloud 환경에서 운영"
       // TODO(선택): 서비스별로 해결한 문제·성과 구체화
     ],
