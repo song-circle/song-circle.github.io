@@ -96,6 +96,7 @@ window.PROJECTS = [
   },
   {
     slug: "jjin-review",
+    image: "/assets/projects/jjin-review.webp",
     title: { ko: "찐후기 필터", en: "Sponsored review badge (Chrome)" },
     summary: {
       ko: "블로그 검색 결과에 협찬 표기가 있는 글인지 배지로 보여 주는 크롬 확장. 본문의 협찬 문구와 배너 이미지 속 글자까지 확인하고 근거를 보여 줍니다. 데이터는 수집하지 않습니다. 네이버 검색 결과 지원.",
@@ -109,6 +110,7 @@ window.PROJECTS = [
   },
   {
     slug: "sql-genius",
+    image: "/assets/projects/sql-genius.webp",
     title: { ko: "SQL Genius", en: "SQL Genius" },
     summary: {
       ko: "자연어로 설명하면 SQL을 만들어 주고, 기존 쿼리를 분석해 더 빠른 버전을 제안하는 도구. MySQL·PostgreSQL·Oracle·SQL Server 지원, CLI와 웹 UI 제공.",
@@ -122,6 +124,7 @@ window.PROJECTS = [
   },
   {
     slug: "account-monitor",
+    image: "/assets/projects/account-monitor.webp",
     title: { ko: "가상계좌 입금 모니터링", en: "Virtual account deposit monitor" },
     summary: {
       ko: "가상계좌 입금 내역을 실시간으로 확인하는 웹 애플리케이션. 계좌번호·인증키 로그인, 30초 자동 갱신.",
@@ -135,6 +138,7 @@ window.PROJECTS = [
   },
   {
     slug: "market-monitor",
+    image: "/assets/projects/market-monitor.webp",
     title: { ko: "시장 알리미", en: "Market notifier" },
     summary: {
       ko: "한국 주식시장 장 시작(09:00)·마감(15:30)에 환율·국제 유가·금 시세를 텔레그램으로 보내는 프로그램. 의존성 없는 단일 실행 파일.",
@@ -148,6 +152,7 @@ window.PROJECTS = [
   },
   {
     slug: "daily-log",
+    image: "/assets/projects/daily-log.webp",
     title: { ko: "하루기록", en: "Daily Log" },
     summary: {
       ko: "삼성페이·카카오페이·카드사 앱 결제 알림을 자동으로 모아 하루 소비를 기록하는 Android 앱. 결제처별 자동 카테고리 분류.",
@@ -175,6 +180,7 @@ window.PROJECTS = [
   },
   {
     slug: "agent-workbench",
+    image: "/assets/projects/agent-workbench.webp",
     title: { ko: "Agent Workbench", en: "Agent Workbench" },
     summary: {
       ko: "영어 유튜브 채널 'Agent Workbench'의 코드 저장소. Claude Code 스킬, MCP 서버, 훅 등을 영상마다 하나씩 실제로 만들고, 깨진 부분까지 기록합니다.",
